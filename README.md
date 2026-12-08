@@ -10,8 +10,12 @@
 | `CONTRIBUTING.md` | 贡献指南，作为全组织仓库的默认值 |
 | `CODE_OF_CONDUCT.md` | 行为准则 |
 | `SECURITY.md` | 安全策略与漏洞上报方式 |
-| `ISSUE_TEMPLATE/` | 全组织默认 Issue 模板 |
+| `.github/ISSUE_TEMPLATE/` | 全组织默认 Issue 模板 |
 | `PULL_REQUEST_TEMPLATE.md` | 全组织默认 PR 模板 |
+
+
+> 注意：Issue 模板必须放在本仓库的 `.github/ISSUE_TEMPLATE/`。本仓库本身已经名为
+> `.github`，所以路径里会出现两层 `.github`；这是 GitHub 对默认 Issue 模板位置的硬性要求。
 
 ## 生效方式
 

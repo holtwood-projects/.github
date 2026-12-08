@@ -5,6 +5,10 @@ holtwood-projects 的组织级 `.github` 仓库，托管组织资料与社区健
 
 ## [Unreleased]
 
+### 修复
+
+- 将组织默认 Issue 模板从仓库根目录 `ISSUE_TEMPLATE/` 移到 `.github/ISSUE_TEMPLATE/`；根目录模板不会被 GitHub 识别。README 补充双层 `.github` 路径说明。
+
 ### 新增
 
 - 新增组织 profile README（profile/README.md），包含组织项目一览。
