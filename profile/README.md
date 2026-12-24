@@ -1,15 +1,16 @@
 # Holtwood Projects
 
-从零构建、可直接运行的完整项目：Web、GPU、系统工具与教学实现。
+从零构建的小型产品、应用与工具：本地优先软件、Web、GPU、系统工具与教学实现。
 
 维护者：[holtwood](https://github.com/holtwood)
 
-> **维护模式（2026-11-06）**：这些是可运行的历史项目，不是当前主线。新功能默认不开发；只做构建、安全与文档修复。当前系统工作在 [holtwood-systems](https://github.com/holtwood-systems)，比赛在 [holtwood-arena](https://github.com/holtwood-arena)。
+> **组织定位（2026-12-23）**：这里放小型产品、应用与工具。公开仓库以保持可运行、可复现为基线，按项目独立维护；不再统一视为停止新功能的历史项目。当前系统工作在 [holtwood-systems](https://github.com/holtwood-systems)，比赛在 [holtwood-arena](https://github.com/holtwood-arena)。
 
 ## 这里放什么
 
-clone 下来、按 README 就能跑起来的完整项目，大致三类：
+clone 下来、按 README 就能跑起来的完整项目，大致四类：
 
+- **小型产品**：围绕真实使用场景持续维护的应用；部分产品仓库保持私有，不在这里列名
 - **工具**：解决实际使用中的问题，本地优先，数据尽量不出设备
 - **教学实现**：把经典算法或系统从零写一遍，代码结构优先于功能数量
 - **GPU / 高性能**：CUDA、WebGPU、数值计算，附基准与复现步骤

@@ -17,6 +17,7 @@ holtwood-projects 的组织级 `.github` 仓库，托管组织资料与社区健
 
 ### 变更
 
+- 组织定位由“历史项目 / 维护模式”调整为“小型产品、应用与工具”（2026-12-23）；组织主页只写类别，不列私有仓名称。
 - 组织改名 `holtwood-projects`（2026-10-19）：组织主页、社区健康文件与全部链接同步新名。
 - 品牌名统一为 holtwood-projects（取代早期的 build-workbench）。
 - 项目一览中 webrtc-demo 更新为 webrtc-call。
